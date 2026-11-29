@@ -28,7 +28,7 @@
 		"@nestjs/platform-express": "^7.0.0",
 		"class-transformer": "^0.3.1",
 		"class-validator": "^0.12.2",
-		"mongoose": "^5.10.0",
+		"mongoose": "^6.13.12",
 		"passport": "^0.4.1",
 		"passport-local": "^1.0.0",
 		"passport-local-mongoose": "^6.0.1",
