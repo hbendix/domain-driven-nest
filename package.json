@@ -21,7 +21,7 @@
 		"test:e2e": "jest --config ./test/jest-e2e.json"
 	},
 	"dependencies": {
-		"@nestjs/common": "^7.0.0",
+		"@nestjs/common": "^10.4.16",
 		"@nestjs/config": "^0.5.0",
 		"@nestjs/core": "^7.0.0",
 		"@nestjs/mongoose": "^7.0.2",
